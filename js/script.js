@@ -15,7 +15,7 @@ function validateForm() {
     console.log(name, email, message);
     if (name === "" || email === "" || message === "") {
         /// if any field is empty, alert the user
-        alert("pleade fill out all fields.");
+        alert("please fill out all fields.");
     } else {
         /// if all fields are filled, proceed to submit the form
         alert("Thank you for your message, " + name + "!");
