@@ -1,0 +1,12 @@
+.logo-icon {
+    background-color: blue;
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    background-image: url(https://mimo.app/i/earth.png);
+    background-size: cover;
+}
+.main-header {
+    display: flex;
+    justify-content: space-between;
+}
